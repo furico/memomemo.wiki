@@ -5,3 +5,10 @@
 ```
 curl {url} > {file_name}
 ```
+
+## Git
+
+### サブモジュールを更新する
+```
+git submodule update
+```
