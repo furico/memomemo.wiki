@@ -10,5 +10,6 @@ curl {url} > {file_name}
 
 ### サブモジュールを更新する
 ```
+git submodule update --init
 git submodule update
 ```
