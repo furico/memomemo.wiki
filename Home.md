@@ -23,7 +23,20 @@ linuxのls。
 ## Git
 
 ### サブモジュールを更新する
+
 ```
 git submodule update --init
 git submodule update
+```
+
+### コミットログ編集時のエディタをVimにする
+
+```sh
+# 日本語が文字化けしないようエンコードはutf-8指定。
+$ git config --global core.editor 'vim -c "set fileencoding=utf-8"'
+```
+
+```sh
+# Mac の場合はこうかな
+$ git config --global core.editor /Applications/MacVim.app/Contents/MacOS/Vim
 ```
